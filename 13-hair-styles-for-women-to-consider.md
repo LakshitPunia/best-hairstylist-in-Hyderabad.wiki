@@ -1,0 +1,16 @@
+The best hair styles for women are selected based on the face shape in addition to other things such as fashion and season. Oval faces can match with about any hairstyle style and look much better with short hair. Round faces (wide cheeks and soft, non-angular features) go well with longer layered looks while women with heart-shaped (wider at the top, coming to a point at the chin) can play around with a variety of hair lengths and even full bangs that are cut straight across the face such as the Reese Witherspoon.
+
+Square faces (wide face and angular features especially the jaw line) look better with soft and layered cuts. You can choose bangs and create movement in a sweeping effect or definitely round the corners because shapes with lots of layers will accentuate the movement. Otherwise, this kind of face does not go well with straight-across bangs and sharp-edged bobs as they make a square-shaped face look boxy. Those with a big forehead should choose bangs although they can be hard to pull off if you have very curly hair. In that case, shorter layers at about chin length instead can take some weight off your hair. 
+
+You can also select a hair style based on whether you want focus on eyes. In that case, create volume at the hairline away from your face and with a side part instead of having severe looks like a center part that direct attention to the nose. Super-short cuts such as the pixie cut tend to work best with faces with small features (nose, lips, eyes and cheeks) and not when trying to deemphasize any features.    
+Other than that, here are some to hairstyles from [best hairstylist in Hyderabad](https://shapesstylelounge.com/) which you can consider: 
+1. **Smooth & Glossy**: Super straight, sleek bangs make it easy to to pull your hair back into a chic ponytail. 
+2. **Loose Ombré Waves**: These feature youthful, face-framing waves. 
+3. **Sleek Bob**: Features nape-length layers that are shorter in back and then adds swings to minimize flaws. Longer pieces in front give impression of sharper angles where they are needed. 
+4. **Symmetrical Waves**: The waves allow you to highlight an area or facial features by selecting layers that "point" toward that area.
+5. **Dramatic Bangs**: Eyebrow-skimming bangs can play up your eyes and also cover forehead wrinkles. 
+6. **Short and Wispy**: Textured few wispy, longer strands at the back can help distract from neck wrinkles even if the cut is short. 
+7. **Voluminous Waves**: This can be used to emphasize the curvature of your cheekbones. Such hairstyles for women can be used to frame the face to embrace the bone structure. 
+8. **Long and Beachy**: You can use the style to add dimension to face by concentrating highlights around the face. 
+9. **Blown-out Bob**: Adding layers on top will help create volume at the crown and then work on the volume by taking a few strokes with a teasing comb in order to help perk up your face. Avoid flat-against-the-head against you are 16. 
+10.**Shoulder Length, Subtle Bangs**: This style from best hairstylist in Hyderabad can be worn to make your hair more youthful, when the end of your hair are looking ragged and are more likely to split and break after years of chemical treatment.
